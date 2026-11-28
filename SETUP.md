@@ -41,13 +41,13 @@ Ask if they want to go ahead.
   `https://github.com/refaelhal/bare-browser/releases/latest/download/Bare-Setup.exe` (about 240 MB).
 - Open it with `Start-Process`. Then tell the person:
   - Windows may say "Windows protected your PC". That's because the installer isn't signed yet. If they trust it, they click **More info**, then **Run anyway**. That's their choice, not yours.
-  - They pick who it's for and where it goes, then click **Install**.
-- Wait until they say it's installed.
+  - Then it installs by itself, with no questions, and opens Bare.
+- Wait until they say Bare is open.
 
 ### Step 3. Open Bare
 
 - If Chrome is running (`Get-Process chrome -ErrorAction SilentlyContinue`), ask the person to close it, so their open tabs come over too. Don't close it yourself, because it might have unsaved work. If they'd rather keep it open, carry on: everything except the open tabs still comes over.
-- Ask them to open Bare.
+- Bare opens by itself after installing. If it didn't, ask them to open it from the Start menu.
 
 ### Step 4. Move everything from Chrome
 
@@ -58,15 +58,14 @@ Ask if they want to go ahead.
 
 ### Step 5. Sign in to Google
 
-- Ask them to go to `https://accounts.google.com` in Bare and sign in.
-- Google doesn't accept a password typed straight into Bare, so Bare shows a panel with **Sign in with Firefox**. They click it. Bare opens a clean Firefox window (their own Firefox if they have it, or a private copy Bare gets from Mozilla). They sign in there, including any 2-step check on their phone. Firefox then closes by itself and Bare is signed in.
-- After sign-in, Bare also brings in the passwords saved in their Google account. That's where Chrome saves passwords for anyone signed in to Chrome, so in most cases that is all of them. Don't ask them to export passwords from Chrome.
+- When the move is done, the same screen has **Sign in to Google**. Ask them to click it. (Later it's under ⋯ → Settings → Passwords.)
+- Google doesn't accept a password typed straight into Bare, so Bare opens a clean Firefox window (their own Firefox if they have it, or a private copy Bare gets from Mozilla). They sign in there, including any 2-step check on their phone. Firefox then closes by itself and Bare is signed in.
+- Right after, Bare brings in the passwords saved in their Google account. Google may show a small window asking them to confirm it's them; they type their Google password there once. That's where Chrome saves passwords for anyone signed in to Chrome, so in most cases that is all of them. Don't ask them to export passwords from Chrome.
 - If they use Bitwarden, 1Password or another password manager extension, it came over in step 4. Ask them to unlock it once in Bare.
 
 ### Step 6. Make Bare the default browser
 
-- Open the default apps page: `Start-Process ms-settings:defaultapps`.
-- Ask them to find Bare, open it and click **Set default**. Windows only lets the person do this, so don't try to change it with the registry.
+- On the same done screen, ask them to click **Make default**. Windows opens Bare's page in its own settings, and they click **Set default** there. Windows only lets the person do this, so don't try to change it with the registry.
 
 ### Step 7. Check that it works
 

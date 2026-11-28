@@ -19,10 +19,10 @@ You only install it once. After that, Bare keeps itself up to date: each new ver
 ## Installing
 
 1. Open the file you downloaded.
-2. Windows may say "Windows protected your PC". That's only because the installer isn't signed yet, so click More info, then Run anyway.
-3. Pick who it's for and where it goes. Click Install.
+2. Windows may say "Windows protected your PC", because the installer isn't signed yet. Click More info, then Run anyway.
+3. That's it. Bare installs by itself in a few seconds and opens.
 
-The first time it opens, one button moves everything over from Chrome (or Edge, Firefox and others): bookmarks, history, open tabs and extensions. Signing in to Google brings your passwords. [SETUP.md](SETUP.md) has every step.
+The first time it opens, one button moves everything over from Chrome (or Edge, Firefox and others): bookmarks, history, open tabs and extensions. Then one more button signs you in to Google, which brings your passwords and signs you in to Gmail and YouTube. Both are optional.
 
 You can remove it any time from Settings, under Apps and then Installed apps.
 
